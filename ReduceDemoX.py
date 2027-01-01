@@ -1,9 +1,13 @@
 from functools import reduce
 CheckEven=lambda No:(No%2==0)
 Map = lambda No:No+1
+<<<<<<< HEAD
     return No+1
 def Addition(A,B):
     return (A+B)
+=======
+Addition =lambda A,B:(A+B)
+>>>>>>> ae13ac1 (Python Application)
 
 
 
